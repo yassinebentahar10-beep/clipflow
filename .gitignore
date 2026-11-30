@@ -1,3 +1,6 @@
 .DS_Store
 *.log
 .build/
+
+# Vidéos produites en session cloud (non versionnées)
+sorties/
